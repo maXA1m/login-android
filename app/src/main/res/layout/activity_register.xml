@@ -31,7 +31,7 @@
             android:orientation="vertical">
 
 
-            <android.support.v7.widget.AppCompatImageView
+            <androidx.appcompat.widget.AppCompatImageView
                 android:id="@+id/logo"
                 android:layout_width="86dp"
                 android:layout_height="86dp"
@@ -172,7 +172,7 @@
                         android:textColorHint="#ddd"
                         android:textSize="16sp" />
 
-                    <android.support.v7.widget.AppCompatImageView
+                    <androidx.appcompat.widget.AppCompatImageView
                         android:layout_width="32dp"
                         android:layout_height="match_parent"
                         android:layout_gravity="center_vertical"
@@ -188,7 +188,7 @@
                     android:layout_marginTop="4dp"
                     android:background="@color/transparent_gray" />
 
-                <android.support.v7.widget.AppCompatButton
+                <androidx.appcompat.widget.AppCompatButton
                     android:id="@+id/email_sign_in_button"
                     android:layout_width="wrap_content"
                     android:layout_height="32dp"
