@@ -58,7 +58,6 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="20dp"
-                    android:labelFor="@id/fname"
                     android:text="@string/fname"
                     android:textColor="@color/white"
                     android:textSize="12sp" />
@@ -88,7 +87,6 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="20dp"
-                    android:labelFor="@id/lname"
                     android:text="@string/lname"
                     android:textColor="@color/white"
                     android:textSize="12sp" />
@@ -118,7 +116,6 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="20dp"
-                    android:labelFor="@id/email"
                     android:text="@string/email"
                     android:textColor="@color/white"
                     android:textSize="12sp" />
@@ -148,7 +145,6 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="20dp"
-                    android:labelFor="@id/password"
                     android:text="@string/password"
                     android:textColor="@color/white"
                     android:textSize="12sp" />
