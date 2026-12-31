@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.maxa1m.loginpage"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.maxa1m.loginpage"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
         vectorDrawables.useSupportLibrary = true
@@ -33,8 +33,22 @@ android {
 
     lint {
         abortOnError = true
+        warningsAsErrors = true
         checkReleaseBuilds = false
+        disable += setOf(
+            "GradleDependency",
+            "AndroidGradlePluginVersion",
+            "NewerVersionAvailable",
+            "IconLocation",
+            "IconMissingDensityFolder",
+            "Overdraw",
+            "MonochromeLauncherIcon"
+        )
     }
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.compilerArgs.addAll(listOf("-Xlint:all", "-Xlint:-processing", "-Werror"))
 }
 
 dependencies {

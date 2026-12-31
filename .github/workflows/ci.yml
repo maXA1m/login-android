@@ -32,3 +32,11 @@ jobs:
 
       - name: Build, test, and lint
         run: ./gradlew testDebugUnitTest compileDebugAndroidTestJavaWithJavac lintDebug assembleDebug
+
+      - name: Print Android Lint report on failure
+        if: failure()
+        run: |
+          REPORT="app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt"
+          if [ -f "$REPORT" ]; then
+            cat "$REPORT"
+          fi
