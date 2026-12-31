@@ -1,8 +1,61 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Android Studio / IntelliJ IDEA / Rider
 *.iml
-.gradle
-/local.properties
-/.idea
+.idea/
+!/.idea/runConfigurations/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Keystore & signing files
+*.jks
+*.keystore
+
+# Profiling, coverage & test reports
+*.exec
+*.ec
+jacoco/
+lint-results*.html
+lint-results*.xml
+
+# Google Services
+google-services.json
+
+# OS files
 .DS_Store
-/build
-/captures
-.externalNativeBuild
+Thumbs.db
+Desktop.ini
+*.swp
+*~
