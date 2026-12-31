@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.maxa1m.loginpage"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.maxa1m.loginpage"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
         vectorDrawables.useSupportLibrary = true
@@ -35,8 +35,6 @@ android {
         abortOnError = true
         warningsAsErrors = true
         checkReleaseBuilds = false
-        textReport = true
-        textOutput = file("stdout")
         disable += setOf(
             "GradleDependency",
             "AndroidGradlePluginVersion",
