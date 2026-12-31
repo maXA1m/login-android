@@ -1,27 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Login page</string>
 
-    <!-- Strings related to login -->
+    <!-- Labels and hints -->
     <string name="prompt_email">john.doe@example.com</string>
     <string name="prompt_password">Password</string>
     <string name="fname_hint">John</string>
     <string name="lname_hint">Doe</string>
     <string name="action_sign_in">Login</string>
-    <string name="action_sign_in_short">Sign in</string>
-    <string name="error_invalid_email">This email address is invalid</string>
-    <string name="error_invalid_password">This password is too short</string>
-    <string name="error_incorrect_password">This password is incorrect</string>
-    <string name="error_field_required">This field is required</string>
-    <string name="permission_rationale">"Contacts permissions are needed for providing email
-        completions."
-    </string>
     <string name="fname">First Name</string>
     <string name="lname">Last Name</string>
     <string name="login">LOGIN</string>
     <string name="register">REGISTER</string>
-    <string name="terms_condition">Terms &amp; Condition</string>
+    <string name="terms_condition">Terms &amp; Conditions</string>
     <string name="create_account">CREATE ACCOUNT</string>
     <string name="forgot_password">Forgot Password?</string>
     <string name="email">Email</string>
     <string name="password">Password</string>
+
+    <!-- Validation and status messages -->
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">Password must be at least 5 characters</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="message_login_success">Signed in as %1$s</string>
+    <string name="message_register_success">Account created for %1$s %2$s</string>
+    <string name="message_forgot_password">Password reset is not configured in this UI demo</string>
+    <string name="message_terms_notice">Terms &amp; Conditions showcase placeholder</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_app_logo">Application logo</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="cd_open_register">Open registration screen</string>
 </resources>

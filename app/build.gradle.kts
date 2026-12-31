@@ -33,8 +33,24 @@ android {
 
     lint {
         abortOnError = true
+        warningsAsErrors = true
         checkReleaseBuilds = false
+        textReport = true
+        textOutput = file("stdout")
+        disable += setOf(
+            "GradleDependency",
+            "AndroidGradlePluginVersion",
+            "NewerVersionAvailable",
+            "IconLocation",
+            "IconMissingDensityFolder",
+            "Overdraw",
+            "MonochromeLauncherIcon"
+        )
     }
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.compilerArgs.addAll(listOf("-Xlint:all", "-Xlint:-processing", "-Werror"))
 }
 
 dependencies {

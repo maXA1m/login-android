@@ -5,11 +5,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/colorPrimary"
-    android:gravity="center_horizontal"
-    android:orientation="vertical"
     tools:context=".LoginActivity">
 
-    <!-- Login progress -->
     <ProgressBar
         android:id="@+id/login_progress"
         style="?android:attr/progressBarStyleLarge"
@@ -36,6 +33,7 @@
                 android:layout_height="86dp"
                 android:layout_gravity="center_horizontal"
                 android:layout_marginTop="24dp"
+                android:contentDescription="@string/cd_app_logo"
                 android:scaleType="fitCenter"
                 android:src="@drawable/logo" />
 
@@ -43,84 +41,88 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:paddingBottom="@dimen/activity_vertical_margin"
-                android:paddingLeft="@dimen/activity_horizontal_margin"
-                android:paddingRight="@dimen/activity_horizontal_margin"
-                android:paddingTop="@dimen/activity_vertical_margin">
+                android:paddingStart="@dimen/activity_horizontal_margin"
+                android:paddingTop="@dimen/activity_vertical_margin"
+                android:paddingEnd="@dimen/activity_horizontal_margin"
+                android:paddingBottom="@dimen/activity_vertical_margin">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp"
+                    android:layout_marginTop="16dp"
                     android:text="@string/login"
-                    android:textColor="#fff"
+                    android:textColor="@color/white"
                     android:textSize="24sp" />
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp"
+                    android:layout_marginTop="20dp"
+                    android:labelFor="@id/email"
                     android:text="@string/email"
-                    android:textColor="#fff"
+                    android:textColor="@color/white"
                     android:textSize="12sp" />
 
-                <AutoCompleteTextView
+                <EditText
                     android:id="@+id/email"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:autofillHints="emailAddress"
                     android:background="@android:color/transparent"
                     android:hint="@string/prompt_email"
+                    android:imeOptions="actionNext"
                     android:inputType="textEmailAddress"
                     android:maxLines="1"
-                    android:singleLine="true"
-                    android:textColor="#fff"
-                    android:textColorHint="#ddd"
-                    android:textSize="16sp" />
+                    android:minHeight="48dp"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/hint_text"
+                    android:textSize="16sp"
+                    tools:targetApi="o" />
 
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginTop="4dp"
                     android:background="@color/transparent_gray" />
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="24dp"
+                    android:layout_marginTop="20dp"
+                    android:labelFor="@id/password"
                     android:text="@string/password"
-                    android:textColor="#fff"
+                    android:textColor="@color/white"
                     android:textSize="12sp" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
                     android:orientation="horizontal">
 
                     <EditText
                         android:id="@+id/password"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
                         android:layout_weight="1"
+                        android:autofillHints="password"
                         android:background="@android:color/transparent"
                         android:hint="@string/prompt_password"
-                        android:imeActionId="6"
-                        android:imeActionLabel="@string/action_sign_in_short"
-                        android:imeOptions="actionUnspecified"
+                        android:imeOptions="actionDone"
                         android:inputType="textPassword"
                         android:maxLines="1"
-                        android:singleLine="true"
-                        android:textColor="#fff"
-                        android:textColorHint="#ddd"
-                        android:textSize="16sp" />
+                        android:minHeight="48dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/hint_text"
+                        android:textSize="16sp"
+                        tools:targetApi="o" />
 
-                    <androidx.appcompat.widget.AppCompatImageView
-                        android:layout_width="32dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center_vertical"
-                        android:layout_marginTop="4dp"
-                        android:padding="5dp"
+                    <androidx.appcompat.widget.AppCompatImageButton
+                        android:id="@+id/password_toggle"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/cd_show_password"
+                        android:padding="12dp"
                         app:srcCompat="@drawable/ic_remove_red_eye_white_24dp" />
 
                 </LinearLayout>
@@ -128,7 +130,6 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginTop="4dp"
                     android:background="@color/transparent_gray" />
 
                 <TextView
@@ -136,30 +137,30 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="end"
-                    android:layout_marginTop="4dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="48dp"
                     android:text="@string/forgot_password"
-                    android:textColor="#fff" />
+                    android:textColor="@color/white" />
 
                 <androidx.appcompat.widget.AppCompatButton
                     android:id="@+id/email_sign_in_button"
                     android:layout_width="wrap_content"
-                    android:layout_height="32dp"
+                    android:layout_height="wrap_content"
                     android:layout_gravity="center_horizontal"
-                    android:layout_marginTop="32dp"
+                    android:layout_marginTop="16dp"
                     android:background="@drawable/btn_bg"
-                    android:paddingLeft="40dp"
-                    android:paddingRight="40dp"
-                    android:paddingTop="0dp"
+                    android:minHeight="48dp"
+                    android:paddingStart="40dp"
+                    android:paddingEnd="40dp"
                     android:text="@string/action_sign_in"
-                    android:textColor="#fff"
+                    android:textColor="@color/white"
                     android:textSize="15sp" />
 
             </LinearLayout>
 
         </LinearLayout>
-
-
-
 
         <View
             android:id="@+id/bg"
@@ -171,15 +172,17 @@
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/add"
-            android:layout_width="84dp"
-            android:layout_height="84dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_above="@+id/terms"
-            android:scaleType="fitXY"
-            android:layout_alignParentRight="true"
-            android:layout_marginRight="16dp"
-            android:onClick="onShowRegisterClick"
-            android:clickable="true"
-            app:srcCompat="@drawable/ic_add_white_24dp" />
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="16dp"
+            android:contentDescription="@string/cd_open_register"
+            app:backgroundTint="@color/colorAccent"
+            app:fabCustomSize="64dp"
+            app:maxImageSize="28dp"
+            app:srcCompat="@drawable/ic_add_white_24dp"
+            app:tint="@color/white" />
 
         <TextView
             android:id="@+id/terms"
@@ -187,14 +190,16 @@
             android:layout_height="wrap_content"
             android:layout_alignParentBottom="true"
             android:background="@color/white"
-            android:paddingBottom="24dp"
-            android:paddingLeft="16dp"
-            android:paddingRight="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="48dp"
+            android:paddingStart="16dp"
             android:paddingTop="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp"
             android:text="@string/terms_condition"
             android:textColor="@color/gray" />
-
-
 
     </RelativeLayout>
 </FrameLayout>
